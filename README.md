@@ -512,7 +512,13 @@ MIT License - See LICENSE file for details
 - **PEFT** library by Hugging Face
 - **bitsandbytes** for quantization
 
+---
 
+## 📧 Contact
+
+- **Issues**: [GitHub Issues](https://github.com/yourusername/llama-finetuning/issues)
+- **Email**: your.email@example.com
+- **Twitter**: @yourhandle
 
 ---
 
