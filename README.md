@@ -517,8 +517,8 @@ MIT License - See LICENSE file for details
 ## 📧 Contact
 
 - **Issues**: [GitHub Issues](https://github.com/yourusername/llama-finetuning/issues)
-- **Email**: your.email@example.com
-- **Twitter**: @yourhandle
+- **Email**: shiva2vk@gmail.com
+
 
 ---
 
